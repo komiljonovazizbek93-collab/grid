@@ -1,0 +1,12 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.asosiy {
+  display: grid;
+  grid-template-columns: 280px 1fr 280px;
+  height: 100vh;
+}
+.asosiy div {
+  border: 2px solid gray;
+}
